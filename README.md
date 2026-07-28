@@ -142,3 +142,12 @@ The AERIS-10 main sub-systems are:
 4. **Antenna**: Choose appropriate array for your version
 5. **Enclosure**: 3D printable files in `/10_docs/Hardware/Enclosure`
 
+---
+
+## License
+
+This project is licensed under the **Waefrebeorn Umbrella License v3.0**.
+See the [LICENSE](LICENSE) file for the full license text.
+
+The Waefrebeorn Umbrella License is a custom source-available license.
+It is not OSI-approved and not FSF-approved.
